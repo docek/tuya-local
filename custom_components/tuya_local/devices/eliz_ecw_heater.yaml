@@ -38,9 +38,9 @@ entities:
         name: hvac_action
         mapping:
           - dps_val: heating
-            value: heating
-          - dps_val: warming
             value: idle
+          - dps_val: warming
+            value: heating
   - entity: lock
     translation_key: child_lock
     category: config
